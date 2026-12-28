@@ -31,3 +31,13 @@ oauth_creds.json
 **/.env.*
 !.env.example
 !**/.env.example
+
+# Standalone local agent authentication files
+.claude.json
+**/.claude.json
+.codex.json
+**/.codex.json
+.mcp.local.json
+**/.mcp.local.json
+auth.json
+**/auth.json
